@@ -1,10 +1,10 @@
 {
-  "name": "Cartoon Quiz",
-  "short_name": "Quiz",
+  "name": "PlayLearn - Kids Study",
+  "short_name": "PlayLearn",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffcc00",
+  "background_color": "#f4fbff",
+  "theme_color": "#ff7aa2",
   "icons": [
     {
       "src": "icons/icon-192x192.png",
