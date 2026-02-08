@@ -1,9 +1,7 @@
-const CACHE_NAME = "cartoon-quiz-cache-v1";
+const CACHE_NAME = "lugha-bridge-cache-v1";
 const urlsToCache = [
   "/",
-  "/index.html",
-  "/style.css",
-  "/script.js",
+  "/LughaBridge.html",
   "/icons/icon-192x192.png",
   "/icons/icon-512x512.png"
 ];
