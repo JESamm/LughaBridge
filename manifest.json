@@ -1,6 +1,6 @@
 {
-  "name": "Cartoon Quiz",
-  "short_name": "Quiz",
+  "name": "LughaBridge PlayLearn",
+  "short_name": "LughaBridge",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#ffffff",

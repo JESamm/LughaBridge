@@ -1,4 +1,4 @@
-const CACHE_NAME = "cartoon-quiz-cache-v1";
+const CACHE_NAME = "lugha-bridge-cache-v1";
 const urlsToCache = [
   "/",
   "/LughaBridge.html",
